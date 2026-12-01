@@ -82,9 +82,11 @@ To run tests:
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Contact
 
 For issues or suggestions, please open an issue in this repository or contact [amy@ecosystem.ai](mailto:amy@ecosystem.ai).
 ```
+
+
